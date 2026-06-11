@@ -8,6 +8,7 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.0+-7F52FF?logo=kotlin)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
 ![License](https://img.shields.io/badge/License-MIT-green)
+![Stars](https://img.shields.io/github/stars/yuanke110/yiyoubi?style=social)
 
 [English](#english) | 中文
 
@@ -71,6 +72,8 @@
 
 ```bash
 cd android
+# 下载语音识别模型（首次构建需要）
+./scripts/download-vosk-model.bat
 # 用 Android Studio 打开项目，或命令行构建：
 ./gradlew assembleDebug
 # APK 输出: app/build/outputs/apk/debug/app-debug.apk
@@ -159,8 +162,8 @@ API 运行在 `http://localhost:3000`
 ### Quick Start
 
 ```bash
-# Android
-cd android && ./gradlew assembleDebug
+# Android (first time: download vosk model)
+cd android && ./scripts/download-vosk-model.bat && ./gradlew assembleDebug
 
 # Web
 cd web && npm install && npm run dev
