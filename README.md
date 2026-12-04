@@ -81,25 +81,6 @@ cd android
 
 要求：Android SDK 35，JDK 17
 
-### Web
-
-```bash
-cd web
-npm install
-npm run dev
-```
-
-访问 `http://localhost:5173`
-
-### Server
-
-```bash
-cd server
-npm install
-npm run dev
-```
-
-API 运行在 `http://localhost:3000`
 
 ## 权限说明
 
